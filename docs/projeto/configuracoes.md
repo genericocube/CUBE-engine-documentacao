@@ -24,3 +24,9 @@ As configurações do projeto são organizadas por categorias. As capturas abaix
 
 ### Camadas
 ![Configurações de camadas](../assets/projeto-camadas.png)
+
+## Exemplo de colisão
+
+A captura mostra uma esfera em contato com quatro cubos na cena.
+
+![Exemplo de colisão entre uma esfera e quatro cubos](../assets/exemplo-colisao.png)
