@@ -1,6 +1,8 @@
 # CUBE Engine — Documentação
 
-Manual de uso da **CUBE Engine**, uma engine 3D leve em desenvolvimento.
+Manual de uso da **CUBE Engine**, uma engine 3D leve em desenvolvimento. Aqui você encontra explicações sobre o editor, os componentes, as configurações do projeto e as ferramentas de criação de lógica.
+
+## Começar
 
 - [Abrir a documentação](docs/README.md)
 - [Visão geral do editor](docs/editor/visao-geral.md)

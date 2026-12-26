@@ -1,6 +1,6 @@
 # Visão geral do editor
 
-O editor reúne a Hierarquia, a visualização 3D, o Inspetor e o explorador de arquivos do projeto.
+O editor reúne a Hierarquia, a visualização 3D, o Inspetor e o explorador de arquivos do projeto. A imagem abaixo mostra a disposição geral dessas áreas.
 
 ![Janela principal da CUBE Engine](../assets/editor-completo.png)
 
