@@ -1,0 +1,14 @@
+Site da documentação da CUBE Engine (MkDocs Material). Publica sozinho pelo GitHub Actions a cada envio para main.
+Ler este arquivo antes; depois só as páginas necessárias.
+
+Páginas (docs/): index, primeiros-passos, editor/{visao-geral,hierarquia,inspetor,componentes,controles-da-visualizacao,arquivos-e-projetos},
+projeto/{configuracoes,prefabs,lod}, logica/{editores,nos,api-lua}. Menu: mkdocs.yml. Estilo: docs/stylesheets/extra.css. Imagens: docs/assets.
+
+Regras: pt-BR, texto curto e natural. Fonte = código da engine (genericocube/CUBE-engine, ler context.txt e mapa.txt de lá); não inventar.
+Não criar documentação no repo da engine. Plano curto antes de escrever. Commits como genericocube, sem créditos. Conferir o Actions.
+Validar: mkdocs build --strict.
+
+De onde vem: nós = nodes.cpp/node_code.cpp; Lua = lua_game.cpp; campos = inspector*.cpp; prefabs = prefab*.cpp; LOD = inspector_lod.cpp.
+Prints: compilar (ferramentas/compilar_nuvem.sh linux) e rodar no Xvfb com xdotool, na mesma chamada do shell.
+
+Falta: prints de prefabs e LOD.

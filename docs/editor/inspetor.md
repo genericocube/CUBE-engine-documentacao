@@ -67,3 +67,5 @@ A seção **Roteiros** permite associar arquivos `.roteiro` ou `.nos` ao objeto.
 ## Modelos e materiais
 
 Quando o Filtro de malha usa um arquivo `.glb`, o Inspetor mostra os espaços de materiais do modelo. Os materiais importados são somente leitura. Use **Extrair materiais** para criar arquivos `.material` editáveis no projeto.
+
+Veja o significado de cada campo em [Componentes](componentes.md).

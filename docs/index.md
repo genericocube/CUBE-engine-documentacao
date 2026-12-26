@@ -41,6 +41,6 @@ Acesse a página oficial para acompanhar as versões e baixar os arquivos dispon
 ## Conteúdo
 
 - **Começo:** [Primeiros passos](primeiros-passos.md)
-- **Editor:** [Visão geral](editor/visao-geral.md) · [Hierarquia](editor/hierarquia.md) · [Inspetor](editor/inspetor.md) · [Visualização 3D](editor/controles-da-visualizacao.md) · [Arquivos e projetos](editor/arquivos-e-projetos.md)
-- **Projeto:** [Configurações](projeto/configuracoes.md)
+- **Editor:** [Visão geral](editor/visao-geral.md) · [Hierarquia](editor/hierarquia.md) · [Inspetor](editor/inspetor.md) · [Componentes](editor/componentes.md) · [Visualização 3D](editor/controles-da-visualizacao.md) · [Arquivos e projetos](editor/arquivos-e-projetos.md)
+- **Projeto:** [Configurações](projeto/configuracoes.md) · [Prefabs](projeto/prefabs.md) · [LOD](projeto/lod.md)
 - **Lógica:** [Editores de nós e roteiros](logica/editores.md) · [Lista de nós](logica/nos.md) · [API Lua](logica/api-lua.md)

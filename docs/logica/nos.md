@@ -40,9 +40,9 @@ Em **Mover**, **Girar** e **Escalar**, o campo **Valor** aceita `automático`, `
 
 | Nó | O que faz |
 | --- | --- |
-| Definir velocidade | Define a velocidade (Corpo Rígido) |
-| Aplicar força | Força contínua (Corpo Rígido) |
-| Aplicar impulso | Impulso único (Corpo Rígido) |
+| Definir velocidade | Define a velocidade (Rigidbody) |
+| Aplicar força | Força contínua (Rigidbody) |
+| Aplicar impulso | Impulso único (Rigidbody) |
 | Andar (personagem) | Anda em X e Z |
 | Pular | Pula, se estiver no chão |
 | No chão? | Informa se o personagem está no chão |

@@ -35,7 +35,7 @@ Colisões exigem o componente **Colisor**.
 | `shape` | `cube`, `sphere`, `cylinder`, `cone`, `pyramid`, `capsule` ou `plane` |
 | `model` | Arquivo `.glb`; `""` volta à forma pronta. Exige Filtro de malha |
 | `style` | 0 sólido, 1 com contorno, 2 só linhas |
-| `vx`, `vy`, `vz` | Velocidade (Corpo Rígido) |
+| `vx`, `vy`, `vz` | Velocidade (Rigidbody) |
 | `grounded` | Está no chão (Controlador de Personagem, somente leitura) |
 | `volume` | Volume (Som 3D) |
 | `text`, `playing` | Texto e animação (elementos de interface) |
@@ -54,8 +54,8 @@ Use `:` para chamar.
 | `destroy()` | Apaga o objeto |
 | `distance(outro)` | Distância até outro objeto |
 | `touching(nome ou objeto)` | Primeiro objeto encostado, ou `nil`. O argumento é opcional |
-| `add_force(x, y, z)` | Força contínua (Corpo Rígido) |
-| `add_impulse(x, y, z)` | Impulso único (Corpo Rígido) |
+| `add_force(x, y, z)` | Força contínua (Rigidbody) |
+| `add_impulse(x, y, z)` | Impulso único (Rigidbody) |
 | `walk(x, z)` | Anda nessa velocidade (Controlador de Personagem) |
 | `jump(velocidade)` | Pula, se estiver no chão (Controlador de Personagem) |
 | `play()`, `stop()` | Toca ou para o som (Som 3D) |
