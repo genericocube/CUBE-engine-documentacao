@@ -8,6 +8,8 @@ Um prefab é um objeto, com os filhos, salvo em um arquivo `.prefab` para ser re
 2. **Colocar na cena:** arraste o `.prefab` para a cena, ou clique nele com o botão direito e escolha **Colocar na cena**.
 3. **Editar:** dê duplo clique no `.prefab`, faça as mudanças, salve e clique em **Voltar**.
 
+![Prefab criado, com os botões no Inspetor](../assets/prefab-criado.png)
+
 Na Hierarquia, as cópias aparecem em azul. Se o arquivo sumir, aparecem em vermelho.
 
 ## Mudanças nas cópias

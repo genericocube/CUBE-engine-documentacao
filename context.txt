@@ -11,4 +11,4 @@ Validar: mkdocs build --strict.
 De onde vem: nós = nodes.cpp/node_code.cpp; Lua = lua_game.cpp; campos = inspector*.cpp; prefabs = prefab*.cpp; LOD = inspector_lod.cpp.
 Prints: compilar (ferramentas/compilar_nuvem.sh linux) e rodar no Xvfb com xdotool, na mesma chamada do shell.
 
-Falta: prints de prefabs e LOD.
+LOD: o modelo é filho do objeto com Grupo LOD. Página de créditos: docs/creditos.md.
