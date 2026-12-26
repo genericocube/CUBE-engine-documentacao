@@ -2,6 +2,12 @@
 
 Este manual reúne instruções de uso e referências da interface da CUBE Engine. Os nomes dos controles seguem os rótulos usados no editor.
 
+## Baixar a CUBE Engine
+
+Acesse a página oficial no itch.io para acompanhar as versões e baixar os arquivos disponíveis:
+
+**[Baixar CUBE Engine](https://generico-cube.itch.io/cube-engine)**
+
 ## Editor
 
 - [Visão geral](editor/visao-geral.md)
