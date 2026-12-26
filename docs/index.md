@@ -1,24 +1,30 @@
 # CUBE Engine
 
-Bem-vindo à documentação oficial da **CUBE Engine**.
+<p class="subtitle">Manual oficial da engine</p>
 
-Este manual reúne instruções de uso e referências da interface da CUBE Engine. Os nomes dos controles seguem os rótulos usados no editor.
+A documentação reúne as informações sobre o editor, os componentes, as configurações do projeto e as ferramentas de criação de lógica.
 
 <div class="grid cards" markdown>
 
--   **Editor**
+-   :material-view-dashboard-outline: **Editor**
+
+    ---
 
     Conheça a interface, a Hierarquia, o Inspetor e a visualização 3D.
 
     [Explorar o editor](editor/visao-geral.md)
 
--   **Projeto**
+-   :material-cog-outline: **Projeto**
+
+    ---
 
     Consulte as configurações disponíveis para a engine e para cada projeto.
 
     [Ver configurações](projeto/configuracoes.md)
 
--   **Lógica**
+-   :material-graph-outline: **Lógica**
+
+    ---
 
     Saiba mais sobre os editores de nós visuais e roteiros.
 
@@ -28,21 +34,12 @@ Este manual reúne instruções de uso e referências da interface da CUBE Engin
 
 ## Baixar a CUBE Engine
 
-Acesse a página oficial no itch.io para acompanhar as versões e baixar os arquivos disponíveis.
+Acesse a página oficial para acompanhar as versões e baixar os arquivos disponíveis.
 
-[**Baixar CUBE Engine**](https://generico-cube.itch.io/cube-engine)
+[**Página da CUBE Engine no itch.io**](https://generico-cube.itch.io/cube-engine)
 
 ## Conteúdo
 
-### Editor
-- [Visão geral](editor/visao-geral.md)
-- [Hierarquia](editor/hierarquia.md)
-- [Inspetor](editor/inspetor.md)
-- [Controles da visualização 3D](editor/controles-da-visualizacao.md)
-- [Arquivos e projetos](editor/arquivos-e-projetos.md)
-
-### Projeto
-- [Configurações](projeto/configuracoes.md)
-
-### Lógica
-- [Editores de nós e roteiros](logica/editores.md)
+- **Editor:** [Visão geral](editor/visao-geral.md) · [Hierarquia](editor/hierarquia.md) · [Inspetor](editor/inspetor.md) · [Visualização 3D](editor/controles-da-visualizacao.md) · [Arquivos e projetos](editor/arquivos-e-projetos.md)
+- **Projeto:** [Configurações](projeto/configuracoes.md)
+- **Lógica:** [Editores de nós e roteiros](logica/editores.md)
