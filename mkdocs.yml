@@ -34,6 +34,7 @@ docs_dir: docs
 
 nav:
   - Início: index.md
+  - Primeiros passos: primeiros-passos.md
   - Editor:
       - Visão geral: editor/visao-geral.md
       - Hierarquia: editor/hierarquia.md
@@ -44,6 +45,8 @@ nav:
       - Configurações: projeto/configuracoes.md
   - Lógica:
       - Editores de nós e roteiros: logica/editores.md
+      - Lista de nós: logica/nos.md
+      - API Lua: logica/api-lua.md
 
 extra_css:
   - stylesheets/extra.css

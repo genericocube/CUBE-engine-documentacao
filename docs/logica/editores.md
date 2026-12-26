@@ -4,10 +4,10 @@ A CUBE Engine oferece um editor de nós visuais e um editor de roteiros. Os arqu
 
 ## Editor de nós
 
-![Editor de nós vazio](../assets/editor-nos-vazio.png)
+![Editor de nós](../assets/editor-nos-exemplo.png)
 
 ## Editor de roteiro
 
-![Editor de roteiro vazio](../assets/editor-roteiro-vazio.png)
+![Editor de roteiro](../assets/editor-roteiro-exemplo.png)
 
-As imagens mostram os editores em seu estado inicial, sem nós ou instruções adicionados.
+Veja a [lista de nós](nos.md) e a [API Lua](api-lua.md).
