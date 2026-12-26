@@ -12,7 +12,7 @@ Clique no nome de um objeto para selecioná-lo. Quando um objeto é selecionado,
 
 Use o campo **Buscar...** no topo do painel para filtrar os objetos pelo nome. A busca não altera a cena: ela apenas reduz temporariamente os itens exibidos.
 
-- Pressione **Enter**** para encerrar a digitação.
+- Pressione **Enter** para encerrar a digitação.
 - Pressione **Esc** para limpar a busca.
 - Use o botão **x** para limpar o campo.
 
