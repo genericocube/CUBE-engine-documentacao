@@ -1,7 +1,6 @@
 site_name: CUBE Engine
 site_description: Manual oficial da CUBE Engine
 site_url: https://genericocube.github.io/CUBE-engine-documentacao/
-language: pt-BR
 
 theme:
   name: material
