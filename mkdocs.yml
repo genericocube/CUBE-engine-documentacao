@@ -5,19 +5,30 @@ site_url: https://genericocube.github.io/CUBE-engine-documentacao/
 theme:
   name: material
   language: pt
-  logo:
-  favicon:
+  icon:
+    logo: material/cube-outline
+    repo: fontawesome/brands/github
   palette:
     - scheme: slate
       primary: custom
       accent: custom
   features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tabs
+    - navigation.tabs.sticky
     - navigation.sections
+    - navigation.expand
+    - navigation.path
     - navigation.top
     - navigation.footer
     - search.suggest
     - search.highlight
+    - toc.follow
     - content.code.copy
+
+repo_url: https://github.com/genericocube/CUBE-engine-documentacao
+repo_name: GitHub
 
 docs_dir: docs
 
@@ -38,6 +49,8 @@ extra_css:
   - stylesheets/extra.css
 
 markdown_extensions:
+  - attr_list
+  - md_in_html
   - tables
   - admonition
   - pymdownx.details
