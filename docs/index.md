@@ -6,7 +6,7 @@ A documentação reúne as informações sobre o editor, os componentes, as conf
 
 <div class="grid cards" markdown>
 
--   :material-view-dashboard-outline: **Editor**
+-   **Editor**
 
     ---
 
@@ -14,7 +14,7 @@ A documentação reúne as informações sobre o editor, os componentes, as conf
 
     [Explorar o editor](editor/visao-geral.md)
 
--   :material-cog-outline: **Projeto**
+-   **Projeto**
 
     ---
 
@@ -22,7 +22,7 @@ A documentação reúne as informações sobre o editor, os componentes, as conf
 
     [Ver configurações](projeto/configuracoes.md)
 
--   :material-graph-outline: **Lógica**
+-   **Lógica**
 
     ---
 
