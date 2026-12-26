@@ -1,0 +1,49 @@
+site_name: CUBE Engine
+site_description: Manual oficial da CUBE Engine
+site_url: https://genericocube.github.io/CUBE-engine-documentacao/
+language: pt-BR
+
+theme:
+  name: material
+  language: pt
+  logo:
+  favicon:
+  palette:
+    - scheme: slate
+      primary: custom
+      accent: custom
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+docs_dir: docs
+
+nav:
+  - Início: index.md
+  - Editor:
+      - Visão geral: editor/visao-geral.md
+      - Hierarquia: editor/hierarquia.md
+      - Inspetor: editor/inspetor.md
+      - Visualização 3D: editor/controles-da-visualizacao.md
+      - Arquivos e projetos: editor/arquivos-e-projetos.md
+  - Projeto:
+      - Configurações: projeto/configuracoes.md
+  - Lógica:
+      - Editores de nós e roteiros: logica/editores.md
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - tables
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+
+plugins:
+  - search
