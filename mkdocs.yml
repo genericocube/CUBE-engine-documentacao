@@ -50,6 +50,7 @@ nav:
       - Editores de nós e roteiros: logica/editores.md
       - Lista de nós: logica/nos.md
       - API Lua: logica/api-lua.md
+  - Termos de uso: termos.md
   - Créditos: creditos.md
 
 extra_css:
