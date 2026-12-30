@@ -46,6 +46,7 @@ nav:
       - Configurações: projeto/configuracoes.md
       - Prefabs: projeto/prefabs.md
       - LOD: projeto/lod.md
+      - Exportar o jogo: projeto/exportacao.md
   - Lógica:
       - Editores de nós e roteiros: logica/editores.md
       - Lista de nós: logica/nos.md

@@ -2,7 +2,7 @@ Site da documentação da CUBE Engine (MkDocs Material). Publica sozinho pelo Gi
 Ler este arquivo antes; depois só as páginas necessárias.
 
 Páginas (docs/): index, primeiros-passos, editor/{visao-geral,hierarquia,inspetor,componentes,controles-da-visualizacao,arquivos-e-projetos},
-projeto/{configuracoes,prefabs,lod}, logica/{editores,nos,api-lua}, termos, creditos. Menu: mkdocs.yml. Estilo: docs/stylesheets/extra.css. Imagens: docs/assets.
+projeto/{configuracoes,prefabs,lod,exportacao}, logica/{editores,nos,api-lua}, termos, creditos. Menu: mkdocs.yml. Estilo: docs/stylesheets/extra.css. Imagens: docs/assets.
 
 Regras: pt-BR, texto curto e natural. Fonte = código da engine (genericocube/CUBE-engine, ler context.txt e mapa.txt de lá); não inventar.
 Não criar documentação no repo da engine. Plano curto antes de escrever. Commits como genericocube, sem créditos. Conferir o Actions.
